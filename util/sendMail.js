@@ -19,6 +19,7 @@ const transporter = nodemailer.createTransport({
  * @param {string} message - email message (HTML or text)
  */
 export const sendMail = async (to, subject, message) => {
+  console.log("POST/sendMail : " + to);
   try {
     const mailOptions = {
       from: process.env.EMAIL_USER,

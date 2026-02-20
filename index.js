@@ -15,7 +15,10 @@ app.use(rateLimit({ windowMs: 15 * 60 * 1000, max: 200, standardHeaders: true, l
 
 
 // ── Health ────────────────────────────────────────────────────────────────────
-app.get("/health", (_, res) => res.json({ success: true, service: "AI Interviewer Mail Service", status: "healthy", timestamp: new Date().toISOString() }));
+app.get("/health", (_, res) => {
+  console.log("GET/health")
+  res.json({ success: true, service: "AI Interviewer Mail Service", status: "healthy", timestamp: new Date().toISOString() })
+});
 
 /*
 {
