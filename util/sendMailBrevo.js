@@ -14,7 +14,7 @@ export const sendMailBrevo = async (to, subject, htmlContent) => {
         htmlContent: htmlContent,
         sender: {
             email: process.env.SENDER_EMAIL,
-            name: "ai-interviewer",
+            name: process.env.SENDER_NAME,
         },
         subject: subject,
         to: [
