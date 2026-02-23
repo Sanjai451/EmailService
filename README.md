@@ -21,3 +21,24 @@ PORT=5000
 SENDER_NAME: Name of user who is sending 
 SENDER_EMAIL: Email of user who is sending 
 ```
+
+
+## For sending multiple emails 
+
+POST /sendBatchMail
+```
+const recipients = [
+  {
+    email: "mail1@gmail.com",
+    name: "Student One",
+    subject: "Interview Assigned",
+    htmlContent: "<h3>Hello Student One, Interview Assigned</h3>",
+  },
+  {
+    email: "mail2@gmail.com",
+    name: "Student Two",
+    subject: "Interview Assigned",
+    htmlContent: "<h3>Hello Student Two, Interview Assigned</h3>",
+  },
+];
+```
